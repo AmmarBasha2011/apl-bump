@@ -1,20 +1,20 @@
 {
-  "name": "bump",
-  "package": "bump",
-  "version": "1.0.0",
-  "title": "مكتبة bump — مكتبة bump للغة APL للغة APL",
-  "description": "مكتبة bump للغة APL. كلمات عربية للغة APL تلف حزمة bump.",
-  "entry": "bump_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bump"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bump"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bump"
+ "name": "bump",
+ "package": "bump",
+ "version": "1.0.0",
+ "title": "مكتبة bump للغة APL",
+ "description": "مكتبة bump للغة APL. كلمات عربية للغة APL تلف حزمة bump.",
+ "entry": "bump_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bump"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bump"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bump"
 }
